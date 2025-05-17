@@ -1,0 +1,14 @@
+path: C:/Users/Umutl/Belgeler/GitHub/FocusPostureDetection/object_detection/datasets
+train: object-detection/train/images
+val: object-detection/valid/images
+test: object-detection/test/images
+
+nc: 6
+names: ['defter', 'kalem', 'kitap', 'silgi', 'suluk', 'uc']
+
+roboflow:
+  workspace: final-project-tswwx
+  project: custom-workflow-object-detection-pdzqr
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/final-project-tswwx/custom-workflow-object-detection-pdzqr/dataset/1
