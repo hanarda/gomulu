@@ -3,8 +3,8 @@
 #include "esp_camera.h"
 
 // Wi-Fi Ayarları
-const char* ssid = "Galaxy A5232F2";
-const char* password = "ognu7019";
+const char* ssid = "";
+const char* password = "";
 
 // MQTT Ayarları
 const char* mqtt_server = "192.168.128.232";
